@@ -1,15 +1,16 @@
 # famous 
 
-A tiny Bash script that prints a random quote fetched from [dummyjson.com](https://dummyjson.com/quotes/random).
+A tiny C program that prints a random quote fetched from [ZenQuotes](https://zenquotes.io/).
 
 ## Requirements
 
-- `curl`
-- `jq`
+- A C compiler
+- libcurl development headers (e.g. `libcurl4-openssl-dev`)
 
 ## Usage
 
 ```bash
+make
 ./famous
 ```
 
