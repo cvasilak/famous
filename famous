@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-api="https://dummyjson.com/quotes/random"
+api="https://zenquotes.io/api/random"
 
 response=$(curl -fsS --max-time 5 "$api" 2>/dev/null) || {
     echo "Could not reach quote service." >&2
     exit 1
 }
 
-quote=$(printf '%s' "$response" | jq -r '.quote')
-author=$(printf '%s' "$response" | jq -r '.author')
+quote=$(printf '%s' "$response" | jq -r '.[0].q')
+author=$(printf '%s' "$response" | jq -r '.[0].a')
 
 printf '%s\n\n    -- %s\n' "$quote" "$author"

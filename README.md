@@ -1,6 +1,6 @@
 # famous 
 
-A tiny Bash script that prints a random quote fetched from [dummyjson.com](https://dummyjson.com/quotes/random).
+A tiny Bash script that prints a random quote fetched from [zenquotes.io](https://zenquotes.io/api/random).
 
 ## Requirements
 
